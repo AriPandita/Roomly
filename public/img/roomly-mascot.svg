@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.1" />
+    </filter>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+
+  <!-- Graphic Elements: Elegant Booking Concept -->
+  <!-- Back Card: Calendar/Schedule -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="40" width="220" height="160" rx="16" fill="url(#card-grad)" />
+    <!-- Header of back card -->
+    <rect x="50" y="40" width="220" height="40" rx="16" fill="#15803d" fill-opacity="0.1" />
+    <!-- Dots for window effect -->
+    <circle cx="75" cy="60" r="4" fill="#ef4444" />
+    <circle cx="90" cy="60" r="4" fill="#eab308" />
+    <circle cx="105" cy="60" r="4" fill="#22c55e" />
+    
+    <!-- Skeleton content -->
+    <rect x="70" y="100" width="100" height="12" rx="4" fill="#15803d" fill-opacity="0.2" />
+    <rect x="70" y="125" width="140" height="8" rx="3" fill="#15803d" fill-opacity="0.1" />
+    <rect x="70" y="145" width="80" height="8" rx="3" fill="#15803d" fill-opacity="0.1" />
+  </g>
+
+  <!-- Front Card: Room Status -->
+  <g filter="url(#shadow)">
+    <rect x="180" y="100" width="180" height="140" rx="16" fill="#ffffff" />
+    
+    <!-- Success Badge -->
+    <rect x="200" y="120" width="100" height="24" rx="12" fill="#dcfce7" />
+    <circle cx="212" cy="132" r="6" fill="#22c55e" />
+    <path d="M209 132 L211 134 L215 130" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="224" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#166534">Room Active</text>
+    
+    <!-- Details -->
+    <text x="200" y="175" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1f2937">HQ Boardroom</text>
+    <text x="200" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#6b7280">Capacity: 12 People</text>
+    <text x="200" y="215" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#6b7280">Time: 10:00 - 12:00</text>
+  </g>
+
+  <!-- Elegant floating text at the bottom -->
+  <text x="200" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">ROOMLY</text>
+</svg>

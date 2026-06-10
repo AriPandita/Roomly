@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" width="200" height="50">
+  <defs>
+    <linearGradient id="roomly-green-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#15803d" />
+    </linearGradient>
+  </defs>
+  <!-- Simple stylized R icon block -->
+  <rect x="5" y="5" width="40" height="40" rx="10" fill="url(#roomly-green-grad)" />
+  <text x="25" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="900" fill="#ffffff" text-anchor="middle">R</text>
+  <!-- Text -->
+  <text x="58" y="33" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#1f2937" letter-spacing="-0.5px">Roomly</text>
+</svg>
